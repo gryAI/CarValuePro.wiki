@@ -1,5 +1,7 @@
 # PIPELINE
 Run individual packages:
+- `python -m src.data_pipeline.full_pipeline.extract_refactored` <br>
+or <br>
 - `cd src`
 - `python -m data_pipeline.full_pipeline.extract_refactored`
 
