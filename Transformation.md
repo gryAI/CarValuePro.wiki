@@ -1,0 +1,4 @@
+- detail_mileage
+    - if blank, -1
+    - if N/A, -2
+    - other errors, -3
