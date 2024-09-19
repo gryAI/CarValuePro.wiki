@@ -12,9 +12,10 @@
    - Transformation: Transform and cleanse the extracted data in an analysis-ready format
    - Load: Load the data in the staging (after extraction) table and production (after transformation) table
 
-3. Create an Airflow Pipeline
+3. [NOT YET IMPLEMENTED] Create an Airflow Pipeline
 
-4. Deploy in Docker
+4. [NOT YET IMPLEMENTED] Deploy in Docker
+5. Alternative to 3 and 4 -- Deployed in Render using a Cron Service. 1 Cron Service For each pipeline (incremental and full)
 
 5. Deploy Docker in Render
 
