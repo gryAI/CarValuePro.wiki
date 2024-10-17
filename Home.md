@@ -1,6 +1,6 @@
 # Welcome to the CarValuePro Wiki Page!
 
-### Please refer to the outline below and the corresponding links for more details:
+### Part 1: Data Pipeline
 1. Project Setup 
    - Create GitHub Repo
    - Clone repo in the local directory
@@ -39,4 +39,7 @@
 4. Deploy the Pipeline
       > _Add wiki page here with a step-by-step guide to deployment_ <br>
 
+***
+
  
+### Part 2: Model Development
