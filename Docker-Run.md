@@ -9,3 +9,7 @@ Tag
 
 Push
 - `docker push gryai/data_pipeline:v1.14`
+
+Notes:
+- Ensure that `ENV PYTHONPATH="/project/src"` is in the dockerfile
+- Ensure that `.env` file is included in the `.dockerignore file`
