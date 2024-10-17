@@ -5,7 +5,7 @@
    - Create GitHub Repo
    - Clone repo in the local directory
       > _Add wiki page here with the ff details:_ <br>
-        _Command line scripts to clone repo from github webiste_
+        _Command line scripts to clone repo from github website_
    - Create and activate a virtual environment in the project repo
       > _Add wiki page here with the ff details:_ <br>
       > _Command line scripts to create a virtual environment_ <br>
@@ -17,9 +17,15 @@
 
 2. Create the ETL Pipeline
    - Extraction: Web Scraping using Selenium 
+      > _Add wiki page here with the ff details:_ <br>
+      > _Data extracted_ <br>
+      > _Entry and exit point for full and incremental extraction_ <br>
    - Transformation: Transform and cleanse the extracted data in an analysis-ready format
+      > _Add wiki page here with the ff details:_ <br>
+      > _Data cleansing and transformation applied_ <br>
    - Load: Load the data in the staging (after extraction) table and production (after transformation) table
-   - 
+      > _Add wiki page here with the ff details:_ <br>
+      > _Loading logic for full and incremental processing_ <br>
 
 3. [NOT YET IMPLEMENTED] Create an Airflow Pipeline
 
