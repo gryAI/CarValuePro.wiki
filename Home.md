@@ -26,12 +26,17 @@
    - Load: Load the data in the staging (after extraction) table and production (after transformation) table
       > _Add wiki page here with the ff details:_ <br>
       > _Loading logic for full and incremental processing_ <br>
+   - Orchestrator
+      > _Add wiki page here with the ff details:_ <br>
+      > _Logic for Python Scheduler_ <br>
 
-3. [NOT YET IMPLEMENTED] Create an Airflow Pipeline
+3. Dockerize the Pipeline
+   - Create the DockerFile
+   - Build a Docker image from the DockerFile
+   - Run a container from the built image to execute the pipeline
+   - Push the image to DockerHub
 
-4. [NOT YET IMPLEMENTED] Deploy in Docker
-5. Alternative to 3 and 4 -- Deployed in Render using a Cron Service. 1 Cron Service For each pipeline (incremental and full)
-
-5. Deploy Docker in Render
+4. Deploy the Pipeline
+      > _Add wiki page here with a step-by-step guide to deployment_ <br>
 
  
