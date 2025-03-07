@@ -10,7 +10,9 @@
    - Create and activate a virtual environment in the project repo
       > _Add wiki page here with the ff details:_ <br>
       > _Command line scripts to create a virtual environment_ <br>
-        _Command line script to add a PYTHONPATH in the virtual environment to easily manage and import user-defined modules_
+        _Command line script to add a PYTHONPATH in the virtual environment to easily manage and import user-defined modules_ <br>
+           
+      - Add this at the end of the Script/activate file: `export PYTHONPATH="C:/Users/GRACE ESTRADA/OneDrive/Desktop/CarValuePro/CarValueProRepo/src"`
    - Setup PostgreSQL Database in Render
       > _Add wiki page here with the ff details:_ <br>
       > _Step by step guide to create a PostgreSQL Database instance in Render_ <br>
