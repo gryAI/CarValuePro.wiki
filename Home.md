@@ -39,7 +39,9 @@
 
 4. Deploy the Pipeline
       > _Add wiki page here with a step-by-step guide to deployment_ <br>
-
+   - Pipeline is deployed as a `Background Worker` in Render
+   - It automatically runs the pipeline at a scheduled date specified directly on the code
+   - To run the full pipeline, go to SSH and run `python scripts/run_full_pipeline.py` 
 ***
 
  
